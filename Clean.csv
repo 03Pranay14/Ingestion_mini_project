@@ -1,0 +1,4 @@
+transaction_id,store_location,sale_amount,is_discounted
+1001,Delhi,250.5,False
+1004,Pune,1200.0,True
+1005,Chennai,45.0,True
